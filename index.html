@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cerebral AI Assessment</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="app-wrapper">
+        <div class="app-container glass">
+            <header class="app-header">
+                <h1>Cerebral AI</h1>
+                <p>A Preliminary Cognitive Screening</p>
+            </header>
+
+            <main id="main-content">
+                <!-- Landing Screen -->
+                <section id="landing-screen" class="screen active fade-in">
+                    <h2>Welcome</h2>
+                    <p class="description">This simple 7-question assessment helps identify potential cognitive concern areas based on your self-reported symptoms.</p>
+                    
+                    <div class="alert warning">
+                        <span class="icon">⚠️</span>
+                        <div>
+                            <strong>Medical Disclaimer:</strong> This application is NOT a diagnostic tool. The results provided are for preliminary screening purposes only. Please consult a qualified healthcare professional for medical advice.
+                        </div>
+                    </div>
+                    
+                    <button id="start-btn" class="btn primary glow">Start Assessment</button>
+                </section>
+
+                <!-- Quiz Screen -->
+                <section id="quiz-screen" class="screen hidden">
+                    <div class="progress-wrapper">
+                        <p id="progress-text">Question 1 of 7</p>
+                        <div class="progress-bar-container">
+                            <div id="progress-bar" class="progress-bar"></div>
+                        </div>
+                    </div>
+                    <div class="question-container">
+                        <h3 id="question-text" class="question-text"></h3>
+                        <div id="options-container" class="options-container">
+                            <!-- Buttons injected via JS -->
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Results Screen -->
+                <section id="results-screen" class="screen hidden">
+                    <h2>Assessment Complete</h2>
+                    <div id="result-summary" class="result-summary">
+                        <!-- Result text injected here -->
+                    </div>
+                    
+                    <div id="doctor-recommendation" class="alert danger">
+                        <span class="icon">⚕️</span>
+                        <div>
+                            <strong>Doctor Recommendation:</strong>
+                            <span id="medical-recommendation-text">Based on your responses, we strongly advise you to schedule an appointment with a doctor for a comprehensive cognitive assessment. Early diagnosis is key.</span>
+                        </div>
+                    </div>
+                    
+                    <button id="restart-btn" class="btn secondary">Retake Assessment</button>
+                </section>
+            </main>
+            
+            <footer>
+                <p>&copy; 2026 Cerebral AI | For educational purposes only.</p>
+            </footer>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
